@@ -1,1 +1,12 @@
-$4
+import React from 'react';
+import { RouteObject } from 'react-router-dom';
+import HomePage from './pages/HomePage';
+
+export const routes: RouteObject[] = [
+  {
+    path: '/',
+    element: <HomePage />
+  }
+];
+
+export default routes;
