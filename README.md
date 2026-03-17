@@ -1,11 +1,5 @@
-# React Vite TypeScript MVP
+# My React App
 
-A minimal landingpage built with React, Vite and TypeScript.
+This repository contains a securely bootstrapped React application using Create React App.
 
-## Scripts
-
-- \`npm run dev\` - Development server
-- \`npm run build\` - Production build
-- \`npm run lint\` - Run ESLint
-- \`npm run format\` - Run Prettier
-- \`npm run test\` - Run Jest tests
+## Setup
