@@ -16,6 +16,8 @@
     "react-router-dom": "^6.14.0"
   },
   "devDependencies": {
+    "@typescript-eslint/parser": "latest",
+    "@typescript-eslint/eslint-plugin": "latest",
     "@types/react": "^18.2.0",
     "@types/react-dom": "^18.2.0",
     "@vitejs/plugin-react": "^4.0.0",

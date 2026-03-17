@@ -1,30 +1,28 @@
 module.exports = {
   parser: '@typescript-eslint/parser',
   parserOptions: {
-    ecmaVersion: 2021,
+    ecmaVersion: 2020,
     sourceType: 'module',
-    ecmaFeatures: {
-      jsx: true,
-    },
+    jsx: true,
   },
+  plugins: ['@typescript-eslint', 'react'],
   env: {
     browser: true,
     es2021: true,
+    node: true,
   },
+  extends: [
+    'eslint:recommended',
+    'plugin:@typescript-eslint/recommended',
+    'plugin:react/recommended',
+    'prettier',
+  ],
   settings: {
     react: {
       version: 'detect',
     },
   },
-  plugins: ['react', '@typescript-eslint', 'prettier'],
-  extends: [
-    'eslint:recommended',
-    'plugin:react/recommended',
-    'plugin:@typescript-eslint/recommended',
-    'plugin:prettier/recommended',
-  ],
   rules: {
-    // Enforce Prettier formatting as an ESLint error
-    'prettier/prettier': 'error',
+    // Add projectspecific rules here
   },
 };
