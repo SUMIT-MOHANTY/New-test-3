@@ -1,1 +1,2 @@
-// This file can be used for custom Vite plugins or global types.
+// Entry point placeholder (unused in Vite setup)
+export {};

@@ -1,11 +1,5 @@
-# React Vite TypeScript MVP
+# Project Scaffold
 
-A minimal landingpage built with React, Vite and TypeScript.
+A minimal Python project scaffold with Docker and GitHub Actions CI.
 
-## Scripts
-
-- \`npm run dev\` - Development server
-- \`npm run build\` - Production build
-- \`npm run lint\` - Run ESLint
-- \`npm run format\` - Run Prettier
-- \`npm run test\` - Run Jest tests
+## How to run
